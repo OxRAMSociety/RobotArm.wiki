@@ -17,7 +17,7 @@ The project is structured as a [Kanban board] with the following columns:
 - In progress
 - Done
 
-You can add cards/tasks (or [issues](Cards-as-Issues.md)) to each column to organize the workflow and keep track of the overall progress of the project.
+You can add cards/tasks (or [[issues](Cards-as-Issues)) to each column to organize the workflow and keep track of the overall progress of the project.
 Cards will keep track of the different tasks we need to complete, while the columns assign additional semantics and structure to the workflow.
 
 Here is a rough explanation of what the columns are for.
@@ -35,7 +35,7 @@ This might be the right place to kickstart the conversation!
 
 Here you will find your next tasks.
 
-Cards here are [better organized](Cards-as-Issues.md) and will usually have a corresponding "issue" describing the task in details.
+Cards here are [better organized](Cards-as-Issues) and will usually have a corresponding "issue" describing the task in details.
 The content and structure of the cards in this column might be the result of a meeting.
 
 ## In progress
@@ -60,7 +60,7 @@ This is were you will put your ["in progress"](#in-progress) cards *on hold*.
 
 You can put here a card representing a completed task.
 
-Note that the moment a task is completed might be a good time to write some relevant documentation [in the wiki](GitHub-Wiki.md).
+Note that the moment a task is completed might be a good time to write some relevant documentation [in the wiki](GitHub-Wiki).
 Luckily for you, most of the information about the task progress and completion is already documented in its corresponding issue (right?).
 
 # Moving cards like a magician

@@ -1,13 +1,13 @@
 
-[Home](Home.md)
+[Home](Home)
 
 # Guidelines
 
-- [GitHub Wiki](GitHub-Wiki.md)
-- [GitHub Project](GitHub-Project.md)
-- [Cards as Issues](Cards-as-Issues.md)
-- [Aristotle, categories and labels](Aristotle,-categories-and-labels.md)
-- [Suggestions](Suggestions.md)
+- [GitHub Wiki](GitHub-Wiki)
+- [GitHub Project](GitHub-Project)
+- [Cards as Issues](Cards-as-Issues)
+- [Aristotle, categories and labels](Aristotle,-categories-and-labels)
+- [Suggestions](Suggestions)
 
 
 

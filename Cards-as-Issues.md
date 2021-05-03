@@ -1,6 +1,6 @@
 
 Cards are the *building blocks* of a project.
-If you are working on a particular task, there should be a card documenting it in the [project](GitHub-Project.md).
+If you are working on a particular task, there should be a card documenting it in the [project](GitHub-Project).
 
 # Types of cards
 
@@ -31,7 +31,7 @@ Issue cards are quite more powerful than simple cards.
 Some of the advantages:
 - Allow comments/conversation, allow keeping track of updates/progress;
 - You can assign people/teams to an issue (card);
-- You can [label](Aristotle,-categories-and-labels.md) issues.
+- You can [label](Aristotle,-categories-and-labels) issues.
 
 Additional info about cards/projects interaction can be found in the [official documentation].
 
