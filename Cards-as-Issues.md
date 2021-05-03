@@ -10,7 +10,9 @@ There are two types of card.
 
 Using the "+" sign on the right sign of a project column you can add a simple plain text card.
 
-![Add a simple card](images/add_simple_card.png)
+<p align="center">
+    <img src="images/add_simple_card.png">
+</p>
 
 Actions and formatting on a simple card is quite limited and might be suitable only to quickly record some quick thought.
 It's best to eventually turn them into "issues".
@@ -21,7 +23,9 @@ Issues are an independent concept associated with a repository and typically rep
 
 You can create a card from an existing issue by using the "Add card" button in the top right of the screen.
 
-![Add an issue card](images/add_issue_card.png)
+<p align="center">
+    <img src="images/add_issue_card.png">
+</p>
 
 It will provide a list of existing issues you can drag and drop on the board.
 
@@ -58,6 +62,8 @@ You feel intimidated by the task of creating a new issue?
 Use one of the custom templates during the process of creation of the issue.
 It might ease the pain a bit.
 
-![Templates](images/templates.png)
+<p align="center">
+    <img src="images/templates.png">
+</p>
 
 [official documentation]: https://docs.github.com/en/github/managing-your-work-on-github/adding-issues-and-pull-requests-to-a-project-board

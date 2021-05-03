@@ -12,7 +12,9 @@ Issues in Github (and hence cards in GitHub projects) support [labels].
 
 To add labels to an issue you can use the menu on the right in the issue page (upon creation or later on).
 
-![Add labels to an issue](images/add_labels.png)
+<p align="center">
+    <img src="images/add_labels.png">
+</p>
 
 We have a set of custom labels for the project, but feel free to add new ones if necessary.
 These are:

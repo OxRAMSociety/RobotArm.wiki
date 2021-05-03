@@ -4,7 +4,9 @@ A repository can have multiple *projects* addressing different needs.
 
 In this repository we have a *single project* accessible from the "Projects" tab.
 
-![Projects tab](images/projects_tab.png)
+<p align="center">
+    <img src="images/projects_tab.png">
+</p>
 
 For more info on how to use projects in GitHub check the [official documentation].
 
@@ -17,7 +19,7 @@ The project is structured as a [Kanban board] with the following columns:
 - In progress
 - Done
 
-You can add cards/tasks (or [[issues](Cards-as-Issues)) to each column to organize the workflow and keep track of the overall progress of the project.
+You can add cards/tasks (or [issues](Cards-as-Issues)) to each column to organize the workflow and keep track of the overall progress of the project.
 Cards will keep track of the different tasks we need to complete, while the columns assign additional semantics and structure to the workflow.
 
 Here is a rough explanation of what the columns are for.
@@ -27,7 +29,7 @@ Here is a rough explanation of what the columns are for.
 Put here any rough idea, sketch, thought, proposal you might have regarding the project.
 At this point the card doesn't need to have a proper structure but can be a "brain dump" of related thoughts.
 
-*Do you want the arm to play the Imperial March every time the opponent is checkmated?*
+> Do you want the arm to play the Imperial March every time the opponent is checkmated?
 
 This might be the right place to kickstart the conversation!
 
@@ -46,7 +48,7 @@ If a card is assigned to you, you should probably get to work!
 
 Note that the card (and the corresponding issue) is a first place where you should record any update/progress on the task.
 
-*You are currently teaching a neural net the intricate differences between a bishop and a queen?*
+> You are currently teaching a neural net the intricate differences between a bishop and a queen?
 
 There is probably a card with your name on it!
 
