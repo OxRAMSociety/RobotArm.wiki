@@ -60,7 +60,7 @@ We need different NEMA motors for the arm, but the this shouldn't make any huge 
 
 Motor connectors can be *straight* or *crossed* (check for continuity to figure out what you have, if necessary).
 
-![](https://reprap.org/wiki/File:Rampsv14_wiring_motor_coils.png)
+![Motors wiring](https://reprap.org/mediawiki/images/f/f6/Rampsv14_wiring_motor_coils.png)
 
 The connection goes in only one way on the motor side.
 On the board side, as far as I can tell, connecting the cable in one way or another will only affect the direction of rotation.
