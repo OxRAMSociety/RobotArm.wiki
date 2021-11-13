@@ -1,0 +1,99 @@
+
+**[RAMPS 1.4]** is an *Arduino MEGA 2560* shield commonly used for 3D printers.
+It supports *5 stepper motors*, endstops, multiple fans, a heated bed and *a monitor*. 
+
+It operates at **12V**, and has two pairs of connectors for power (one at 11A and one at **5A**).
+We won't need the former, since this is only powering the heated bed.
+
+The schematics for the board is the following.
+
+![Schematics for RAMPS 1.4](https://reprap.org/mediawiki/images/f/f6/RAMPS1.4schematic.png)
+
+To control the stepper motors, some of the analog pins are used [as digital].
+As such most examples will use the "digital notation" (e.g., `56` instead of `A2`) and in general any pin number higher than `53` corresponds to analog pin `A(54-pin)`.
+
+A snippet of code with all pins defined can be found [here][pin-layout].
+
+# Endstops
+
+We don't really need endstops for the robot arm, but let's keep in mind that we have access to them (for example as safety stop?).
+
+The most common type of [mechanical endstops] is the *Normally Closed* and show a `LOW` read when triggered.
+Depending on the type of endstop you might want to use Arduino's internal *pull-up resistors* by setting pin mode to `INPUT_PULLUP`.
+
+Something like this should work
+
+```{#endstops .c}
+#define ENDSTOP_X_MIN 3
+
+setup() {
+    // ...
+    pinMode(ENDSTOP_X_MIN, INPUT)
+    // ...
+}
+
+loop() {
+    // ...
+    if (digitalRead(ENDSTOP_X_MIN) == LOW) {
+        // do stuff when endstop is triggered
+    }
+    // ...
+}
+```
+
+# Drivers
+
+We will be able to controll 5 out of 6 stepper motors from the RAMPS 1.4.
+For other ways to extend the board see the [following section](#extending-the-board).
+
+See the [drivers section] in the RepRap page for driver compatibility information.
+
+Before connecting the driver, you should set up the jumpers to define the microsteps for each particular driver.
+Experiment with this to see what works best for our setup.
+
+The *trimpod* on the drivers can be used to limit the maximum current provided to the stepper motor.
+If the stepper motor gets hot easily, consider turning down (counter clockwise) the max current.
+
+# Motors
+
+We need different NEMA motors for the arm, but the this shouldn't make any huge difference in the connections with the board.
+
+Motor connectors can be *straight* or *crossed* (check for continuity to figure out what you have, if necessary).
+
+![](https://reprap.org/wiki/File:Rampsv14_wiring_motor_coils.png)
+
+The connection goes in only one way on the motor side.
+On the board side, as far as I can tell, connecting the cable in one way or another will only affect the direction of rotation.
+
+# Power supply
+
+We only need to connect the pair of cables marked as **5A** to a power supply able to sustain **12V** (and provide *at least* 5A of current).
+
+The Arduino MEGA is powered through the RAMPS board if the `D1` diode is present, otherwise you will need to power it separately (allowing for more voltage to be supplied to the RAMPS shield).
+
+![How to locate the D1 diode on the board](https://reprap.org/mediawiki/images/thumb/e/e0/D1D2.jpg/784px-D1D2.jpg)
+
+You can find many videos on YouTube on how to setup a power supply.
+Here is one [good example][power-supply-video].
+
+You will need some cables (e.g., the cables to connect a laptop charger to the AC socket) and a screwdriver to finetune the output voltage.
+
+# Extending the board
+
+`TODO: extend board to allow additional motors`
+
+# Troubleshooting
+
+You can find some tips on how to troubleshoot the RAMPS shield [here][troubleshooting].
+
+<!-- Resources -->
+
+[RAMPS 1.4]: https://reprap.org/wiki/RAMPS_1.4
+[as digital]: https://forum.arduino.cc/t/configure-genuino-mega-2560-analog-pins-to-digital-i-o/395626/2
+[mechanical endstops]: https://reprap.org/wiki/Mechanical_Endstop
+[drivers section]: https://reprap.org/wiki/RAMPS_1.4#Drivers
+[power-supply-video]: https://www.youtube.com/watch?v=Ls-6BeLHbA0
+[pin-layout]: https://reprap.org/wiki/RAMPS_1.4#Pins
+[troubleshooting]: https://reprap.org/mediawiki/index.php?title=Arduino_Mega_Pololu_Shield#Stepper_Driver_Testing
+
+
