@@ -69,6 +69,8 @@ On the board side, as far as I can tell, connecting the cable in one way or anot
 
 We only need to connect the pair of cables marked as **5A** to a power supply able to sustain **12V** (and provide *at least* 5A of current).
 
+> **Note:** a power supply that provide more amperage (e.g., 30A) is fine, while we should run more than 12V through the system (the RAMPS is able to handle 24V but the Arduino Mega is not).
+
 The Arduino MEGA is powered through the RAMPS board if the `D1` diode is present, otherwise you will need to power it separately (allowing for more voltage to be supplied to the RAMPS shield).
 
 ![How to locate the D1 diode on the board](https://reprap.org/mediawiki/images/thumb/e/e0/D1D2.jpg/784px-D1D2.jpg)
@@ -77,6 +79,8 @@ You can find many videos on YouTube on how to setup a power supply.
 Here is one [good example][power-supply-video].
 
 You will need some cables (e.g., the cables to connect a laptop charger to the AC socket) and a screwdriver to finetune the output voltage.
+
+Remember to adjuct the voltage provided by the power supply before connecting it to the system.
 
 # Extending the board
 
