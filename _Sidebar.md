@@ -4,6 +4,7 @@
 # Electronics
 
 - [Arduino and RAMPS](Arduino-and-RAMPS)
+- [Hardware build log](Hardware-build-log.md)
 
 # Guidelines
 
