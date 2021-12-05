@@ -4,7 +4,7 @@ This page is to provide information on 3D printing equipment, materials, and pri
 2. Material settings: 
     Printcore 1: ColorFabb PLA/PHA Shining Silver 2.85 mm * 3 rolls (might need to change)
                  ColorFabb PLA/PHA Sky Blue 2.85 mm * 1 rolls (might need to change)
-    Printcore 2: Ultimaker PVA Filament Natural size 350g
+    Printcore 2: Ultimaker PVA Filament Natural size 350g (1 roll)
 3. Printer settings:
    Printcore 1: AA 0.4
    Printcore 2: BB 0.4
