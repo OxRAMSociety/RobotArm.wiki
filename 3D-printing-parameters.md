@@ -12,7 +12,7 @@ This page is to provide information on 3D printing equipment, materials, and pri
    Infill: Infill Density: 20%  
            Infill Pattern: Triangles  
    Support: On  
-   >>>>Support Extruder: Extruder 2  
+   Support Extruder: Extruder 2  
    Support Placement: Everywhere  
    Support Overhang Angle: 45  
    Build Plate Adhesion: On  
