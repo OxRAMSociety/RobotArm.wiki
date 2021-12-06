@@ -19,7 +19,7 @@ Ultimaker S5
 | --- | --- |
 | Printcore 1 | AA 0.4 |
 | Printcore 2 | BB 0.4 |
-| Prpfile | Normal (0.15mm) |
+| Profile | Normal (0.15mm) |
 | Infill Density | 20% |
 | Infill Pattern | Triangles |
 | Support | On |
