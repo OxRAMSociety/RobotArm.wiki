@@ -1,10 +1,16 @@
 
 [Home](Home)
 
+# Computer Vision
+
 # Electronics
 
 - [Arduino and RAMPS](Arduino-and-RAMPS)
 - [Hardware build log](Hardware-build-log)
+
+# 3D printing
+
+- [Parameters](Parameters)
 
 # Guidelines
 
