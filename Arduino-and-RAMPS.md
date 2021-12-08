@@ -69,7 +69,7 @@ On the board side, as far as I can tell, connecting the cable in one way or anot
 
 We only need to connect the pair of cables marked as **5A** to a power supply able to sustain **12V** (and provide *at least* 5A of current).
 
-> **Note:** a power supply that provide more amperage (e.g., 30A) is fine, while we should run more than 12V through the system (the RAMPS is able to handle 24V but the Arduino Mega is not).
+> **Note:** a power supply that provide more amperage (e.g., 30A) is fine, while we shouldn't run more than 12V through the system (the RAMPS is able to handle 24V but the Arduino Mega is not).
 
 The Arduino MEGA is powered through the RAMPS board if the `D1` diode is present, otherwise you will need to power it separately (allowing for more voltage to be supplied to the RAMPS shield).
 
@@ -84,7 +84,25 @@ Remember to adjuct the voltage provided by the power supply before connecting it
 
 # Extending the board
 
-`TODO: extend board to allow additional motors`
+In order to connect a 6th stepper motor to the RAMPS 1.4 we use a generic stepper motor extender like the one shown in the picture below.
+For different ways of extending the RAMPS board with additional stepper motors see [this][additional-motors].
+
+<p align="center">
+<img src="images/extender.jpg">
+</p>
+
+The stepper motor extender needs to be connected to the 12V power supply and will connect the stepper motor to the RAMPS 1.4.
+
+To connect the extender to the RAMPS, we need to connect 5V and ground pins along with *enable*, *direction*, and *step* pins.
+In our case we are using the AUX-2 cluster in the RAMPS board which provides multiple 5V and ground pins along with `D40`, `D42` and `D44` unused pins (see [build log] for more details).
+
+We can then setup the additional motor in the Arduino code like this:
+
+```{#additional-motor .c}
+#define A_STEP_PIN         42
+#define A_DIR_PIN          40
+#define A_ENABLE_PIN       44
+```
 
 # Troubleshooting
 
@@ -99,5 +117,5 @@ You can find some tips on how to troubleshoot the RAMPS shield [here][troublesho
 [power-supply-video]: https://www.youtube.com/watch?v=Ls-6BeLHbA0
 [pin-layout]: https://reprap.org/wiki/RAMPS_1.4#Pins
 [troubleshooting]: https://reprap.org/mediawiki/index.php?title=Arduino_Mega_Pololu_Shield#Stepper_Driver_Testing
-
-
+[additional-motors]: https://reprap.org/wiki/Adding_more_extruders
+[build-log]: Hardware-build-log.md
