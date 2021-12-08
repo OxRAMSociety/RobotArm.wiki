@@ -104,6 +104,8 @@ We can then setup the additional motor in the Arduino code like this:
 #define A_ENABLE_PIN       44
 ```
 
+In this particular extension board, the microsteps for the motor driver can be configured with a DIP switch (instead of the jumpers used in the RAMPS board).
+
 # Troubleshooting
 
 You can find some tips on how to troubleshoot the RAMPS shield [here][troubleshooting].
