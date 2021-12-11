@@ -3,6 +3,8 @@
 
 # Computer Vision
 
+- [Chess Piece Recognition](Chess-Piece-Recognition.md)
+
 # Electronics
 
 - [Arduino and RAMPS](Arduino-and-RAMPS)

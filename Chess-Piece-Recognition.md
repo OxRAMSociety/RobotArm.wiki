@@ -108,7 +108,7 @@ The results show both success and fail cases.
 <img width="430" alt="image" src="images/computer-vision/120902704-b8c0a300-c639-11eb-86b9-b47c9b2f1989.jpg">
 </p>
 
-### Pacially success
+### Partial success
 
 1. In a darker image, and different focal planes, only some of the pawn can be recognized.
 
