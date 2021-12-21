@@ -53,3 +53,9 @@ Here we are using some pins in the [AUX-2 cluster](https://reprap.org/mediawiki/
 <p align="center" width="600">
 <img src="images/building-log/extender-motor.jpg">
 </p>
+
+9. Connect the LCD display smart controller to the RAMPS 1.4 board
+
+```
+missing image
+```

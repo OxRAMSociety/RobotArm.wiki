@@ -106,6 +106,40 @@ We can then setup the additional motor in the Arduino code like this:
 
 In this particular extension board, the microsteps for the motor driver can be configured with a DIP switch (instead of the jumpers used in the RAMPS board).
 
+# LCD Display
+
+The RAMPS 1.4 board is compatible with a standard 128x64 LCD display.
+RAMPS kits for DIY 3D printers usually provide a [graphic smart controller][lcd-display] similar to the one shown below.
+
+<p align="center">
+<img src="images/lcd-display.jpg">
+</p>
+
+The LCD supports a 4bit serial display interface and is compatible with the [u8g2] Arduino library.
+
+According to the pinout
+
+![Adapter pinout](https://reprap.org/mediawiki/images/a/a6/Reprap_fgdc_smart_adapter_pinout.png)
+
+the LCD display can be initialised as follows:
+
+```{#lcd .c}
+#include <SPI.h>
+#include <U8g2lib.h>
+
+// ...
+
+#define LCD_CS 16
+#define LCD_MOSI 17
+#define LCD_SCK 23
+
+// ...
+
+U8G2_ST7920_128X64_1_SW_SPI u8g2(U8G2_R0, LCD_SCK, LCD_MOSI, LCD_CS);
+```
+
+Have a look at the [example setup code][lcd-display-example] and at the [wiki][u8g2-wiki] for more information on how to use the LCD display.
+
 # Troubleshooting
 
 You can find some tips on how to troubleshoot the RAMPS shield [here][troubleshooting].
@@ -121,3 +155,7 @@ You can find some tips on how to troubleshoot the RAMPS shield [here][troublesho
 [troubleshooting]: https://reprap.org/mediawiki/index.php?title=Arduino_Mega_Pololu_Shield#Stepper_Driver_Testing
 [additional-motors]: https://reprap.org/wiki/Adding_more_extruders
 [build-log]: Hardware-build-log.md
+[lcd-display]: https://reprap.org/wiki/RepRapDiscount_Full_Graphic_Smart_Controller
+[u8g2]: https://github.com/olikraus/u8g2
+[u8g2-wiki]: https://github.com/olikraus/u8g2/wiki
+[lcd-display-example]: https://github.com/OxRAMSociety/RobotArm/blob/main/Electronics/setup-tests/lcd-display/lcd-display.ino
