@@ -3,7 +3,7 @@
 
 # Computer Vision
 
-- [Chess Piece Recognition](Chess-Piece-Recognition.md)
+- [Chess Piece Recognition](Chess-Piece-Recognition)
 
 # Electronics
 
