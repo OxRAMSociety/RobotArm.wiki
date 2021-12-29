@@ -10,3 +10,9 @@ Install MoveIt using the instructions in the link provided. Also follow the inst
 
 https://linuxize.com/post/getting-started-with-tmux/
 OPTIONAL - Install Tmux. Given that we will often have 5 or more command line tabs running simultaneously when controlling the arm, this may prove to be very helpful for managing all of them.
+
+
+https://github.com/equinor/kitchen-rbx1-ros
+Download the URDF RBX1 robot arm's GitHub repo. Move the `rbx1_urdf` folder to the `src` folder in your new workspace.
+
+docs.ros.org/en/hydro/api/moveit_setup_assistant/html/doc/tutorial.html
