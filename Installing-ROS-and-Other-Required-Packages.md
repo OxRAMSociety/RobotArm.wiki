@@ -1,4 +1,4 @@
-NOTE: We will be using `catkin build` to create packages rather than `catkin_make`.
+NOTE: We will be using `catkin build` to create and manage a workspace rather than `catkin_make`.
 
 http://wiki.ros.org/melodic/Installation/Ubuntu
 Install ROS (Full Desktop version) using the instructions in the link provided. Also follow the instructions for installing rosdep.
