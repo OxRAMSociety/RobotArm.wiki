@@ -9,4 +9,4 @@ Install MoveIt using the instructions in the link provided. Also follow the inst
 
 
 https://linuxize.com/post/getting-started-with-tmux/
-OPTIONAL - Install tmux.
+OPTIONAL - Install Tmux. Given that we will often have 5 or more command line tabs running simultaneously when controlling the arm, this may prove to be very helpful for managing all of them.
