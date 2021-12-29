@@ -1,6 +1,6 @@
 http://wiki.ros.org/melodic/Installation/Ubuntu
-Install ROS (Full Desktop version) using the instructions in the link provided. Also follow the instructions for Environment Setup and installing rosdep.
+Install ROS (Full Desktop version) using the instructions in the link provided. Also follow the instructions for installing rosdep.
 
 
 http://docs.ros.org/en/melodic/api/moveit_tutorials/html/doc/getting_started/getting_started.html
-Install MoveIt using the instructions in the link provided. This will include setting up a workspace using catkin.
+Install MoveIt using the instructions in the link provided. Also follow the instructions to set up and configure a workspace using catkin, and add the line to automatically source the workspace to your .bashrc. You do not need to bother installing the config package for the panda arm, as we will be creating one for the RBX1 arm.
