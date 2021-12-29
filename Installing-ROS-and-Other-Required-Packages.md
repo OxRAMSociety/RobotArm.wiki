@@ -15,4 +15,4 @@ OPTIONAL - Install Tmux. Given that we will often have 5 or more command line ta
 https://github.com/equinor/kitchen-rbx1-ros
 Download the URDF RBX1 robot arm's GitHub repo. Move the `rbx1_urdf` folder to the `src` folder in your new workspace.
 
-docs.ros.org/en/hydro/api/moveit_setup_assistant/html/doc/tutorial.html
+http://docs.ros.org/en/hydro/api/moveit_setup_assistant/html/doc/tutorial.html
