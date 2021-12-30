@@ -1,11 +1,13 @@
 NOTE: We will be using `catkin build` to create and manage a workspace rather than `catkin_make`.
 
-http://wiki.ros.org/melodic/Installation/Ubuntu
+This tutorial assumes you have Ubuntu 20.04. It will also work for Ubuntu 18.04 if you change instances of 'noetic' to 'melodic' instead.
+
+http://wiki.ros.org/noetic/Installation
 Install ROS (Full Desktop version) using the instructions in the link provided. Also follow the instructions for installing rosdep.
 
 
 http://docs.ros.org/en/melodic/api/moveit_tutorials/html/doc/getting_started/getting_started.html
-Install MoveIt using the instructions in the link provided. Also follow the instructions to set up and configure a workspace using catkin, and add the line to automatically source the workspace to your `.bashrc`. You do not need to bother installing the config package for the panda arm, as we will be creating one for the RBX1 arm.
+Install MoveIt using the instructions in the link provided. NOTE: Before you run the `catkin config ...` command, you MUST first run `source /opt/ros/noetic/setup.bash`. Also follow the instructions to set up and configure a workspace using catkin, and add the line to automatically source the workspace to your `.bashrc`. You do not need to bother installing the config package for the panda arm, as we will be creating one for the RBX1 arm.
 
 
 https://linuxize.com/post/getting-started-with-tmux/
@@ -16,7 +18,7 @@ https://github.com/equinor/kitchen-rbx1-ros
 Download the RBX1 robot arm's GitHub repo. Move the `rbx1_urdf` folder to the `src` folder in your new workspace. Now navigate to `ws_moveit` and run `catkin build` again so that the folder is recognised as a package.
 
 
-http://docs.ros.org/en/melodic/api/moveit_tutorials/html/doc/setup_assistant/setup_assistant_tutorial.html
+https://ros-planning.github.io/moveit_tutorials/doc/setup_assistant/setup_assistant_tutorial.html
 Use the MoveIt Setup Assistant to configure the arm for use with MoveIt.
 
 Notes for Each Step:
@@ -36,7 +38,7 @@ For the gripper planning group, set the name to 'rbx1_gripper'. Leave IK solver 
 
 7 (Passive Joints) - Skip this step.
 
-8 (ROS Control) - Follow instructions provided. Name the controller as 'rbx1_arm_position_controller'. Note that the stepper motors we use to control the arm work on position inputs (i.e. by telling hem to perform a number of steps) rather than by effort. Velocity control is pending. Choose 'rbx1_arm' as the selected group to be controlled.
+8 (Controllers) - Follow instructions provided. Name the controller as 'rbx1_arm_position_controller'. Note that the stepper motors we use to control the arm work on position inputs (i.e. by telling hem to perform a number of steps) rather than by effort. Velocity control is pending. Choose 'rbx1_arm' as the selected group to be controlled.
 
 9 (Simulation) - Run 'Generate URDF'.
 
