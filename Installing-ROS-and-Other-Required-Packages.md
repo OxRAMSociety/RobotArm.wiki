@@ -13,11 +13,36 @@ OPTIONAL - Install Tmux. Given that we will often have 5 or more command line ta
 
 
 https://github.com/equinor/kitchen-rbx1-ros
-Download the RBX1 robot arm's GitHub repo. Move the `rbx1_urdf` folder to the `src` folder in your new workspace.
+Download the RBX1 robot arm's GitHub repo. Move the `rbx1_urdf` folder to the `src` folder in your new workspace. Now navigate to `ws_moveit` and run `catkin build` again so that the folder is recognised as a package.
 
 
 http://docs.ros.org/en/melodic/api/moveit_tutorials/html/doc/setup_assistant/setup_assistant_tutorial.html
 Use the MoveIt Setup Assistant to configure the arm for use with MoveIt.
 
 Notes for Each Step:
-1 - Choose 'Create New MoveIt Configuration Package'. To load the URDF for the RBX1, select 'Browse' and select the file in the following location in your workspace: `/ws_moveit/src/rbx1_urdf/urdf/rbx1.urdf`. Then select 'Load Files'.
+1 (Start) - Choose 'Create New MoveIt Configuration Package'. To load the URDF for the RBX1, select 'Browse' and select the file in the following location in your workspace: `/ws_moveit/src/rbx1_urdf/urdf/rbx1.urdf`. Then select 'Load Files'. If the package is not found, try running `catkin build` or sourcing your workspace to your `.bashrc` again before re-attempting.
+
+2 (Self-Collisions) - Follow instructions provided. The default parameters are fine.
+
+3 (Virtual Joints) - Follow instructions provided, with the exception of setting the child link to 'base_link' instead of 'panda_link0'.
+
+4 (Planning Groups) - For the arm planning group, set the name to 'rbx1_arm'. Choose KDL to be the IK solver. Define the planning group using the 'Kinematic Chain' option. Choose the Base Link to be 'base_link' and the Tip Link to be 'link_6_hand'.
+
+For the gripper planning group, set the name to 'rbx1_gripper'. Leave IK solver as 'None'. Define the planning group using the 'Add Links' option. The selected links should be the six links with the word 'gripper' in their names.
+
+5 (Robot Poses) - Follow instructions provided, setting a 'home' pose for the rbx1_arm planning group where all the joints are at 0 degrees.
+
+6 (End Effectors) - Set end effector name to be 'rbx1_gripper' and choose 'rbx1_gripper' to be the end effector group. The parent link should be 'link_6_hand'.
+
+7 (Passive Joints) - Skip this step.
+
+8 (ROS Control) - Follow instructions provided. Name the controller as 'rbx1_arm_position_controller'. Note that the stepper motors we use to control the arm work on position inputs (i.e. by telling hem to perform a number of steps) rather than by effort. Velocity control is pending. Choose 'rbx1_arm' as the selected group to be controlled.
+
+9 (Simulation) - Run 'Generate URDF'.
+
+10 (3D Perception) - Skip this step (for now - in future, we may implement a stereo camera for 3D perception).
+
+11 (Author Information) - Follow instructions provided.
+
+12 (Configuration Files) - Select 'Browse' and navigate to the `src` folder in `ws_moveit`. Create a new folder `rbx1_moveit_config` and select it for generating the config files.
+
