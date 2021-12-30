@@ -50,3 +50,16 @@ For the gripper planning group, set the name to 'rbx1_gripper'. Leave IK solver 
 
 Now run `catkin build` again so that the config package is recognised.
 
+
+We will now test our installations by running a test script to move the simulated RBX1 arm.
+
+Create a new package to house the test script - `catkin_create_pkg rbx1_scripts rospy std_msgs moveit_commander moveit_msgs geometry_msgs`
+Navigate to /ws_moveit/ and run `catkin build` to build the new package.
+Navigate to `/rbx1_scripts/src/` and run `touch rbx1_test.py` to create a new python script.
+In our Github repo, navigate to /Movement/Test_Scripts/ and copy + paste the contents of `rbx1_test.py` into this file.
+Run `chmod a+x rbx1_test.py` to make the file executable.
+
+To test our installation, run the following in terminal:
+Tab 1: `roscore`
+Tab 2: `roslaunch rbx1_moveit_config demo.launch` - RViz should load up with the 3D model of the arm.
+Tab 3: `rosrun rbx1_scripts rbx1_test.py` - The arm should carry out a set of move commands.
