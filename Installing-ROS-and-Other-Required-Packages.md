@@ -44,5 +44,7 @@ For the gripper planning group, set the name to 'rbx1_gripper'. Leave IK solver 
 
 11 (Author Information) - Follow instructions provided.
 
-12 (Configuration Files) - Select 'Browse' and navigate to the `src` folder in `ws_moveit`. Create a new folder `rbx1_moveit_config` and select it for generating the config files.
+12 (Configuration Files) - Select 'Browse' and navigate to the `src` folder in `ws_moveit`. Create a new folder `rbx1_moveit_config` and select it for generating the config files. Once the files are generated, exit the setup assistant.
+
+Now run `catkin build` again so that the config package is recognised.
 
