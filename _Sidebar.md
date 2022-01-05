@@ -13,6 +13,7 @@
 # 3D printing
 
 - [Parameters](Parameters)
+- [3D printed parts](3D-printed-parts)
 
 # Guidelines
 
