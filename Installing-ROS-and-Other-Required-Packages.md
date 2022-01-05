@@ -1,0 +1,65 @@
+NOTE: We will be using `catkin build` to create and manage a workspace rather than `catkin_make`.
+
+This tutorial assumes you have Ubuntu 20.04. It will also work for Ubuntu 18.04 if you change instances of 'noetic' to 'melodic' instead.
+
+http://wiki.ros.org/noetic/Installation
+Install ROS (Full Desktop version) using the instructions in the link provided. Also follow the instructions for installing rosdep.
+
+
+http://docs.ros.org/en/melodic/api/moveit_tutorials/html/doc/getting_started/getting_started.html
+Install MoveIt using the instructions in the link provided. NOTE: Before you run the `catkin config ...` command, you MUST first run `source /opt/ros/noetic/setup.bash`. Also follow the instructions to set up and configure a workspace using catkin, and add the line to automatically source the workspace to your `.bashrc`. You do not need to bother installing the config package for the panda arm, as we will be creating one for the RBX1 arm.
+
+
+https://linuxize.com/post/getting-started-with-tmux/
+OPTIONAL - Install Tmux. Given that we will often have 5 or more command line tabs running simultaneously when controlling the arm, this may prove to be very helpful for managing all of them.
+
+
+https://github.com/equinor/kitchen-rbx1-ros
+Download the RBX1 robot arm's GitHub repo. Move the `rbx1_urdf` folder to the `src` folder in your new workspace. Now navigate to `ws_moveit` and run `catkin build` again so that the folder is recognised as a package.
+
+
+https://ros-planning.github.io/moveit_tutorials/doc/setup_assistant/setup_assistant_tutorial.html
+Use the MoveIt Setup Assistant to configure the arm for use with MoveIt.
+
+Notes for Each Step:
+1 (Start) - Choose 'Create New MoveIt Configuration Package'. To load the URDF for the RBX1, select 'Browse' and select the file in the following location in your workspace: `/ws_moveit/src/rbx1_urdf/urdf/rbx1.urdf`. Then select 'Load Files'. If the package is not found, try running `catkin build` or sourcing your workspace to your `.bashrc` again before re-attempting.
+
+2 (Self-Collisions) - Follow instructions provided. The default parameters are fine.
+
+3 (Virtual Joints) - Follow instructions provided, with the exception of setting the child link to 'base_link' instead of 'panda_link0'.
+
+4 (Planning Groups) - For the arm planning group, set the name to 'rbx1_arm'. Choose KDL to be the IK solver. Define the planning group using the 'Kinematic Chain' option. Choose the Base Link to be 'base_link' and the Tip Link to be 'link_6_hand'.
+
+For the gripper planning group, set the name to 'rbx1_gripper'. Leave IK solver as 'None'. Define the planning group using the 'Add Links' option. The selected links should be the six links with the word 'gripper' in their names.
+
+5 (Robot Poses) - Follow instructions provided, setting a 'home' pose for the rbx1_arm planning group where all the joints are at 0 degrees.
+
+6 (End Effectors) - Set end effector name to be 'rbx1_gripper' and choose 'rbx1_gripper' to be the end effector group. The parent link should be 'link_6_hand'.
+
+7 (Passive Joints) - Skip this step.
+
+8 (Controllers) - Follow instructions provided. Name the controller as 'rbx1_arm_position_controller'. Note that the stepper motors we use to control the arm work on position inputs (i.e. by telling hem to perform a number of steps) rather than by effort. Velocity control is pending. Choose 'rbx1_arm' as the selected group to be controlled.
+
+9 (Simulation) - Run 'Generate URDF'.
+
+10 (3D Perception) - Skip this step (for now - in future, we may implement a stereo camera for 3D perception).
+
+11 (Author Information) - Follow instructions provided.
+
+12 (Configuration Files) - Select 'Browse' and navigate to the `src` folder in `ws_moveit`. Create a new folder `rbx1_moveit_config` and select it for generating the config files. Once the files are generated, exit the setup assistant.
+
+Now run `catkin build` again so that the config package is recognised.
+
+
+We will now test our installations by running a test script to move the simulated RBX1 arm.
+
+Create a new package to house the test script - `catkin_create_pkg rbx1_scripts rospy std_msgs moveit_commander moveit_msgs geometry_msgs`
+Navigate to /ws_moveit/ and run `catkin build` to build the new package.
+Navigate to `/rbx1_scripts/src/` and run `touch rbx1_test.py` to create a new python script.
+In our Github repo, navigate to /Movement/Test_Scripts/ and copy + paste the contents of `rbx1_test.py` into this file.
+Run `chmod a+x rbx1_test.py` to make the file executable.
+
+To test our installation, run the following in terminal:
+Tab 1: `roscore`
+Tab 2: `roslaunch rbx1_moveit_config demo.launch` - RViz should load up with the 3D model of the arm.
+Tab 3: `rosrun rbx1_scripts rbx1_test.py` - The arm should carry out a set of move commands.
