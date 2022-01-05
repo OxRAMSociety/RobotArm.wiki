@@ -1,6 +1,10 @@
 
 [Home](Home)
 
+# ROS
+
+- [Installing ROS](Installing-ROS-and-Other-Required-Packages)
+
 # Computer Vision
 
 - [Chess Piece Recognition](Chess-Piece-Recognition)
