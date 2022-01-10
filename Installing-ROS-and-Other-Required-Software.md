@@ -3,8 +3,6 @@ In this tutorial, we will be installing and setting up everything needed to cont
 
 The software that we will be using requires Linux as the operating system; I suggest Ubuntu. You will likely need to install Virtualbox on your PC and run Ubuntu through a virtual machine. This tutorial assumes you have **Ubuntu 20.04**, which is recommended, but it should also work for Ubuntu 18.04 if you change instances of 'noetic' to 'melodic' instead.
 
-**NOTE:** Throughout the tutorial we will be using `catkin build` to create and manage a workspace rather than `catkin_make`.
-
 **1 - Installing ROS**\
 http://wiki.ros.org/noetic/Installation \
 Install ROS (Full Desktop version) using the instructions in the link provided. Also follow the instructions for installing rosdep.
