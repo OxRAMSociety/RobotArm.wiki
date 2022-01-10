@@ -1,7 +1,7 @@
 **Introduction**\
 In this tutorial, we will be installing and setting up everything needed to control the RBX1 arm. We will also test the software pipeline at the end of the tutorial by giving commands to the simulated arm and sending the calculated joint trajectories to an Arduino Mega board.
 
-The software that we will be using requires Linux as the operating system; I suggest Ubuntu. You will likely need to install Virtualbox on your PC and run Ubuntu as a virtual machine. This tutorial assumes you have **Ubuntu 20.04**, which is recommended, but it should also work for Ubuntu 18.04 if you change instances of 'noetic' to 'melodic' instead.
+The software that we will be using requires Linux as the operating system; I suggest Ubuntu. You will likely need to install Virtualbox on your PC and run Ubuntu through a virtual machine. This tutorial assumes you have **Ubuntu 20.04**, which is recommended, but it should also work for Ubuntu 18.04 if you change instances of 'noetic' to 'melodic' instead.
 
 **NOTE:** Throughout the tutorial we will be using `catkin build` to create and manage a workspace rather than `catkin_make`.
 
