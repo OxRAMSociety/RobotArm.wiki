@@ -89,7 +89,6 @@ Open Terminal and run the following commands:\
 
 Unfortunately, the library is currently broken as-is and we have to fix it ourselves. To do this, open Files and navigate to Arduino>libraries>Rosserial_Arduino_Library\src\ros\msg.h. Then do the following:\
 1 - At line 40, replace `#include <cstring>` with the following code:\
-
 `#include <string.h>`
 
 `void memcpy(void *dest, void *src, size_t n)`\
@@ -100,9 +99,8 @@ Unfortunately, the library is currently broken as-is and we have to fix it ourse
        `cdest[i] = csrc[i];  `\
 `}`
 
-2 - 
-
-
+2 - At lines 68 and 182, remove the `std::` from `std::mempy`.
+The library should now be working.
 
 
 **Testing Installations**\
