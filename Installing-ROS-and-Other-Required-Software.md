@@ -1,3 +1,6 @@
+**Introduction**\
+In this tutorial, we will be installing and setting up everything needed to control the RBX1 arm. We will also test the software pipeline at the end of the tutorial by giving commands to the simulated arm and sending the calculated joint trajectories to an Arduino Mega board.
+
 NOTE: We will be using `catkin build` to create and manage a workspace rather than `catkin_make`.
 
 This tutorial assumes you have **Ubuntu 20.04**. It will also work for Ubuntu 18.04 if you change instances of 'noetic' to 'melodic' instead.
