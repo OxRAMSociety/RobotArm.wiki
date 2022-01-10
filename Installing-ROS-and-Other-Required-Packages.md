@@ -65,3 +65,5 @@ Tab 2: `roslaunch rbx1_moveit_config demo.launch` - RViz should load up with the
 Tab 3: `rosrun rbx1_scripts rbx1_test.py` - The arm should carry out a set of move commands.
 
 **Installing Arduino**\
+https://www.arduino.cc/en/Guide/Linux \
+Install Arduino using the instructions in the link provided.
