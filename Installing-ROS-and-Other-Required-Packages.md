@@ -73,10 +73,10 @@ If using Virtualbox, in order to connect an Arduino board, you will have to add 
 
 To select the board in the Arduino IDE, first navigate to Tools>Board and choose 'Arduino Mega or Mega 2560'. Then navigate to Tools>Port and choose the port corresponding to the Arduino Mega 2560. The board must be plugged in for this option to be available!
 
-Try uploading the 'Blink' script in the Basics section of the provided Arduino library (File>Examples). It is possible that you will not have permission to use the serial port to upload; in which case:\
-1 - Open Terminal and run `ls -l /dev/ttyACM*`\
-2 - Run `sudo usermod -a -G dialout username` where `username` is your Linux username.\
-3 - Restart Linux and try uploading the 'Blink' script again.
+Try uploading the 'Blink' script in the Basics section of the provided Arduino library (File>Examples). It is possible that you will not have permission to use the serial port to upload; in which case open Terminal and run the following commands:\
+1 - `ls -l /dev/ttyACM*`\
+2 - `sudo usermod -a -G dialout username` where `username` is your Linux username.\
+Restart Linux and try uploading the 'Blink' script again.
 
 **5 - Installing ROS Serial**\
 Open Terminal and run the following commands:\
