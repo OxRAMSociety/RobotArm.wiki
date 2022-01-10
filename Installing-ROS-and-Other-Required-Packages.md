@@ -20,7 +20,7 @@ Download the RBX1 robot arm's GitHub repo. Move the `rbx1_urdf` folder to the `s
 
 
 https://ros-planning.github.io/moveit_tutorials/doc/setup_assistant/setup_assistant_tutorial.html \
-Use the MoveIt Setup Assistant to configure the arm for use with MoveIt.
+Use the MoveIt Setup Assistant to configure the arm for use with MoveIt, referring also to the notes provided.
 
 Notes for Each Step:\
 1 (Start) - Choose 'Create New MoveIt Configuration Package'. To load the URDF for the RBX1, select 'Browse' and select the file in the following location in your workspace: `/ws_moveit/src/rbx1_urdf/urdf/rbx1.urdf`. Then select 'Load Files'. If the package is not found, try running `catkin build` or sourcing your workspace to your `.bashrc` again before re-attempting.
