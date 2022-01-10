@@ -1,19 +1,20 @@
 NOTE: We will be using `catkin build` to create and manage a workspace rather than `catkin_make`.
 
-This tutorial assumes you have Ubuntu 20.04. It will also work for Ubuntu 18.04 if you change instances of 'noetic' to 'melodic' instead.
+This tutorial assumes you have **Ubuntu 20.04**. It will also work for Ubuntu 18.04 if you change instances of 'noetic' to 'melodic' instead.
 
+**Installing ROS**
 http://wiki.ros.org/noetic/Installation
 Install ROS (Full Desktop version) using the instructions in the link provided. Also follow the instructions for installing rosdep.
 
-
+**Installing MoveIt**
 http://docs.ros.org/en/melodic/api/moveit_tutorials/html/doc/getting_started/getting_started.html
 Install MoveIt using the instructions in the link provided. NOTE: Before you run the `catkin config ...` command, you MUST first run `source /opt/ros/noetic/setup.bash`. Also follow the instructions to set up and configure a workspace using catkin, and add the line to automatically source the workspace to your `.bashrc`. You do not need to bother installing the config package for the panda arm, as we will be creating one for the RBX1 arm.
 
-
+**Installing Tmux**
 https://linuxize.com/post/getting-started-with-tmux/
 OPTIONAL - Install Tmux. Given that we will often have 5 or more command line tabs running simultaneously when controlling the arm, this may prove to be very helpful for managing all of them.
 
-
+**Setting up the Robot Arm**
 https://github.com/equinor/kitchen-rbx1-ros
 Download the RBX1 robot arm's GitHub repo. Move the `rbx1_urdf` folder to the `src` folder in your new workspace. Now navigate to `ws_moveit` and run `catkin build` again so that the folder is recognised as a package.
 
@@ -51,8 +52,7 @@ For the gripper planning group, set the name to 'rbx1_gripper'. Leave IK solver 
 Now run `catkin build` again so that the config package is recognised.
 
 
-We will now test our installations by running a test script to move the simulated RBX1 arm.
-
+**Testing Installation So Far**
 Create a new package to house the test script - `catkin_create_pkg rbx1_scripts rospy std_msgs moveit_commander moveit_msgs geometry_msgs`
 Navigate to /ws_moveit/ and run `catkin build` to build the new package.
 Navigate to `/rbx1_scripts/src/` and run `touch rbx1_test.py` to create a new python script.
