@@ -69,7 +69,7 @@ https://www.arduino.cc/en/software \
 Download the appropriate version of Arduino for your computer (x32 or x64). Extract the folder to your Downloads folder and navigate to the 'arduino-1.8.19-(version)' folder in terminal.\
 Run `sudo ./install.sh` to install Arduino.
 
-If using Virtualbox, in order to connect an Arduino board, you will have to add the device in the Virtualbox Manager. To do so, navigate to Settings>Ports>USB **with the board plugged into your PC** and click the 'add USB filter' icon to the right of the tab. Select the Arduino device. **NOTE: You will have to do this again for every Arduino board you use.** If permissions to access serial ports is asked when subsequently loading Ubuntu, allow the permissions.
+If using Virtualbox, in order to connect an Arduino board, you will have to add the device in the Virtualbox Manager. To do so, navigate to Settings>Ports>USB **with the board plugged into your PC** and click the 'add USB filter' icon to the right of the tab. Select the Arduino device. **NOTE: You will have to do this again for every Arduino board you use.** If permission to access serial ports is asked when subsequently loading Ubuntu, allow permission.
 
 Try uploading the 'Blink' script in the Basics section of the provided Arduino library (File>Examples). It is likely that you will not have permission to use the serial port to upload; in which case:\
 1 - Open Terminal and run `ls -l /dev/ttyACM*`\
