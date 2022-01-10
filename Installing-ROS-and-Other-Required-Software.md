@@ -54,7 +54,7 @@ For the gripper planning group, set the name to 'rbx1_gripper'. Leave IK solver 
 Now run `catkin build` again so that the config package is recognised.
 
 
-**(Recommended) Testing Installation So Far**\
+**Testing Installations So Far**\
 1 - Create a new package to house the test script - `catkin_create_pkg rbx1_scripts rospy std_msgs moveit_commander moveit_msgs geometry_msgs`\
 2 - Navigate to /ws_moveit/ and run `catkin build` to build the new package.\
 3 - Navigate to `/rbx1_scripts/src/` and run `touch rbx1_test.py` to create a new python script.\
