@@ -80,10 +80,13 @@ Try uploading the 'Blink' script in the Basics section of the provided Arduino l
 
 **5 - Installing ROS Serial**\
 Open Terminal and run the following commands:\
-1 - sudo apt-get install ros-noetic-rosserial-arduino
-2 - sudo apt-get install ros-noetic-rosserial
+1 - `sudo apt-get install ros-noetic-rosserial-arduino`\
+2 - `sudo apt-get install ros-noetic-rosserial`
 
-**6 - Installing ROS Serial Arduino Library**
+**6 - Installing ROS Serial Arduino Library**\
 1 - In the Arduino IDE, navigate to Tools>Manage Libraries...\
 2 - Search for 'Rosserial Arduino Library' and select 'Install'.
+
+
+**Testing Installations**\
 
