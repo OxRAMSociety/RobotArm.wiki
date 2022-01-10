@@ -87,6 +87,21 @@ Open Terminal and run the following commands:\
 1 - In the Arduino IDE, navigate to Tools>Manage Libraries...\
 2 - Search for 'Rosserial Arduino Library' and select 'Install'.
 
+Unfortunately, the library is currently broken as-is and we have to fix it ourselves. To do this, open Files and navigate to Arduino>libraries>Rosserial_Arduino_Library\src\ros\msg.h. Then do the following:\
+1 - At line 40, replace `#include <cstring>` with the following code:\
+
+`#include <string.h>    `
+
+`void memcpy(void *dest, void *src, size_t n)  `
+`{  `
+   `char *csrc = (char *)src;  `
+   `char *cdest = (char *)dest;  `
+   `for (int i=0; i<n; i++)  `
+       `cdest[i] = csrc[i];  `
+`}`
+
+
+
 
 **Testing Installations**\
 
