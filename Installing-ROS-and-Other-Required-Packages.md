@@ -39,7 +39,7 @@ For the gripper planning group, set the name to 'rbx1_gripper'. Leave IK solver 
 
 7 (Passive Joints) - Skip this step.
 
-8 (Controllers) - Follow instructions provided. Name the controller as 'rbx1_arm_position_controller'. Note that the stepper motors we use to control the arm work on position inputs (i.e. by telling hem to perform a number of steps) rather than by effort. Velocity control is pending. Choose 'rbx1_arm' as the selected group to be controlled.
+8 (Controllers) - Follow instructions provided. Name the controller as 'rbx1_arm_position_controller'. Note that the stepper motors we use to control the arm work on position inputs (i.e. by telling them to perform a number of steps) rather than by effort. Velocity control is pending. Choose 'rbx1_arm' as the selected group to be controlled.
 
 9 (Simulation) - Run 'Generate URDF'.
 
