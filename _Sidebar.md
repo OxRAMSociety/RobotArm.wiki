@@ -3,7 +3,7 @@
 
 # ROS
 
-- [Installing ROS](Installing-ROS-and-Other-Required-Packages)
+- [Installing ROS and Other Required Packages](Installing-ROS-and-Other-Required-Packages)
 
 # Computer Vision
 
