@@ -60,11 +60,13 @@ Now run `catkin build` again so that the config package is recognised.
 5 - Run `chmod a+x rbx1_test.py` to make the file executable.
 
 To test our installation, run the following in terminal:\
-Tab 1: `roscore`\
+Tab 1: `roscore` - Initialises ROS.\
 Tab 2: `roslaunch rbx1_moveit_config demo.launch` - RViz should load up with the 3D model of the arm.\
 Tab 3: `rosrun rbx1_scripts rbx1_test.py` - The arm should carry out a set of move commands.
 
 **4 - Installing Arduino IDE**\
+Note that for this project we are using an Arduino Mega 2560 board.
+
 https://www.arduino.cc/en/software \
 Download the appropriate version of the Arduino IDE for your computer (x32 or x64). Extract the folder to your Downloads folder and navigate to the 'arduino-1.8.19-(version)' folder in terminal.\
 Run `sudo ./install.sh` to install the Arduino IDE.
@@ -100,8 +102,26 @@ Unfortunately, the library is currently broken as-is and we have to fix it ourse
 `}`
 
 2 - At lines 68 and 182, remove the `std::` from `std::mempy`.
-The library should now be working.
+Save and close the file. The library should now be working.
 
 
 **Testing Installations**\
+1 - Launch the Arduino IDE and create a new blank script.\
+2 - In our Github repo, navigate to /Movement/Arduino Scripts/ROS-motor-test and copy + paste the contents of `ROS-motor-test.ino` into the script. Save the script.
+3 - Verify and Upload the script to the Arduino Mega board.
 
+You now have an Arduino script that retrieves joint trajectory data from MoveIt and converts it into step commands for the motors.
+
+We shall test the entire pipeline. Run the following in Terminal:\
+Tab 1: `roscore` - Initialises ROS.\
+Tab 2: `roslaunch rbx1_moveit_config demo.launch` - RViz should load up with the 3D model of the arm.\
+Tab 3: `rostopic echo /move_group/fake_controller_joint_states` - This will show the current joint trajectory information (we are observing the contents of the topic that houses this information).\
+Tab 4: `rosrun rosserial_python serial_node.py /dev/ttyACM0 _baud:=115200` - This sets up the Arduino Mega as a ROS node, allowing it to receive messages from the joint trajectory topic as a subscriber.\
+Tab 5: `rosrun rbx1_scripts rbx1_test.py` - The arm should carry out a set of move commands.
+
+Quickly switch back to Tab 3 (unnecessary is using Tmux) and make sure the simulated RBX1 arm is visible. You should observe three things:\
+1 - The arm moves to carry out the set of move commands. This means that ROS and MoveIt are working properly, and that MoveIt can solve the inverse kinematics of the RBX1 arm model set up with the Setup Assistant.\
+2 - The joint trajectory information (Tab 3) is changing as the arm is moving. The changing values are the desired joint values (in radians) published by MoveIt as the motion is carried out.\
+3 - One of the LEDs on the Arduino Mega is blinking rapidly whenever the arm is moving. This means that that ROS Serial and all the Arduino-related installations are working and the Arduino Mega is acting as a subscriber, receiving the joint trajectory information whenever it is updated.
+
+If this is all working, **congratulations!** You have the entire software pipeline working in order to control the RBX1 arm. Next steps would be to connect stepper motors to the Arduino and try to get them to move (see related wiki pages) or create new python scripts with which to command the arm!
