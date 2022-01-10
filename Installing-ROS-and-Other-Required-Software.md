@@ -121,7 +121,7 @@ Tab 3: `rostopic echo /move_group/fake_controller_joint_states` - This will show
 Tab 4: `rosrun rosserial_python serial_node.py /dev/ttyACM0 _baud:=115200` - This sets up the Arduino Mega as a ROS node, allowing it to receive messages from the joint trajectory topic as a subscriber.\
 Tab 5: `rosrun rbx1_scripts rbx1_test.py` - The arm should carry out a set of move commands.
 
-Quickly switch back to Tab 3 (unnecessary is using Tmux) and make sure the simulated RBX1 arm is visible. You should observe three things:\
+Quickly switch back to Tab 3 (unnecessary if using Tmux) and make sure the simulated RBX1 arm is visible. You should observe three things:\
 1 - The arm moves to carry out the set of move commands. This means that ROS and MoveIt are working properly, and that MoveIt can solve the inverse kinematics of the RBX1 arm model set up with the Setup Assistant.\
 2 - The joint trajectory information (Tab 3) is changing as the arm is moving. The changing values are the desired joint values (in radians) published by MoveIt as the motion is carried out.\
 3 - One of the LEDs on the Arduino Mega is blinking rapidly whenever the arm is moving. This means that that ROS Serial and all the Arduino-related installations are working and the Arduino Mega is acting as a subscriber, receiving the joint trajectory information whenever it is updated.
