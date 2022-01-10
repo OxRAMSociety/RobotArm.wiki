@@ -7,19 +7,19 @@ http://wiki.ros.org/noetic/Installation \
 Install ROS (Full Desktop version) using the instructions in the link provided. Also follow the instructions for installing rosdep.
 
 **Installing MoveIt**\
-http://docs.ros.org/en/melodic/api/moveit_tutorials/html/doc/getting_started/getting_started.html\
+http://docs.ros.org/en/melodic/api/moveit_tutorials/html/doc/getting_started/getting_started.html \
 Install MoveIt using the instructions in the link provided. NOTE: Before you run the `catkin config ...` command, you MUST first run `source /opt/ros/noetic/setup.bash`. Also follow the instructions to set up and configure a workspace using catkin, and add the line to automatically source the workspace to your `.bashrc`. You do not need to bother installing the config package for the panda arm, as we will be creating one for the RBX1 arm.
 
 **Installing Tmux**\
-https://linuxize.com/post/getting-started-with-tmux/\
+https://linuxize.com/post/getting-started-with-tmux/ \
 OPTIONAL - Install Tmux. Given that we will often have 5 or more command line tabs running simultaneously when controlling the arm, this may prove to be very helpful for managing all of them.
 
 **Setting up the Robot Arm**\
-https://github.com/equinor/kitchen-rbx1-ros\
+https://github.com/equinor/kitchen-rbx1-ros \
 Download the RBX1 robot arm's GitHub repo. Move the `rbx1_urdf` folder to the `src` folder in your new workspace. Now navigate to `ws_moveit` and run `catkin build` again so that the folder is recognised as a package.
 
 
-https://ros-planning.github.io/moveit_tutorials/doc/setup_assistant/setup_assistant_tutorial.html\
+https://ros-planning.github.io/moveit_tutorials/doc/setup_assistant/setup_assistant_tutorial.html \
 Use the MoveIt Setup Assistant to configure the arm for use with MoveIt.
 
 Notes for Each Step:\
@@ -63,3 +63,5 @@ To test our installation, run the following in terminal:
 Tab 1: `roscore`
 Tab 2: `roslaunch rbx1_moveit_config demo.launch` - RViz should load up with the 3D model of the arm.
 Tab 3: `rosrun rbx1_scripts rbx1_test.py` - The arm should carry out a set of move commands.
+
+**Installing Arduino**\
