@@ -3,7 +3,7 @@ NOTE: We will be using `catkin build` to create and manage a workspace rather th
 This tutorial assumes you have **Ubuntu 20.04**. It will also work for Ubuntu 18.04 if you change instances of 'noetic' to 'melodic' instead.
 
 **Installing ROS**\
-http://wiki.ros.org/noetic/Installation\
+http://wiki.ros.org/noetic/Installation \
 Install ROS (Full Desktop version) using the instructions in the link provided. Also follow the instructions for installing rosdep.
 
 **Installing MoveIt**\
