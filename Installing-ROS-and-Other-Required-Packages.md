@@ -73,6 +73,6 @@ If using Virtualbox, in order to connect an Arduino board, you will have to add 
 
 Try uploading the 'Blink' script in the Basics section of the provided Arduino library (File>Examples). It is likely that you will not have permission to use the serial port to upload; in which case:\
 1 - Open Terminal and run `ls -l /dev/ttyACM*`\
-2 - Run `sudo usermod -a -G dialout <username>` where `username` is your Linux username.\
+2 - Run `sudo usermod -a -G dialout username` where `username` is your Linux username.\
 3 - Restart Linux and try uploading the 'Blink' script again.
 
