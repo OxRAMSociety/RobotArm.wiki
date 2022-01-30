@@ -13,7 +13,7 @@ Install ROS (Full Desktop version) using the instructions in the link provided. 
 
 # Installing MoveIt
 
-*Resource:* [http://docs.ros.org/en/noetic/api/moveit_tutorials/html/doc/getting_started/getting_started.html](http://docs.ros.org/en/noetic/api/moveit_tutorials/html/doc/getting_started/getting_started.html)
+*Resource:* [https://ros-planning.github.io/moveit_tutorials/doc/getting_started/getting_started.html](https://ros-planning.github.io/moveit_tutorials/doc/getting_started/getting_started.html)
 
 **NOTE:** Throughout the tutorial we will be using `catkin build` to create and manage a workspace rather than `catkin_make`.
 
