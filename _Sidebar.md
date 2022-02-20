@@ -5,9 +5,15 @@
 
 - [Installing ROS and Other Required Software](Installing-ROS-and-Other-Required-Software)
 
-# Computer Vision
+# Machine Learning
+
+### Computer Vision
 
 - [Chess Piece Recognition](Chess-Piece-Recognition)
+
+### Natural Language Processing
+
+- [Natural Language Processing](Natural-Language-Processing)
 
 # Electronics
 
