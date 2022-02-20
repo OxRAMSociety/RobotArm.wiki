@@ -22,7 +22,7 @@
 - [3D printed parts](3D-printed-parts)
 
 # Modifications to the Design
--
+- [Complication of Modifications to Hardware](Compilation-of-Modifications-to-Hardware)
 
 # Guidelines
 
