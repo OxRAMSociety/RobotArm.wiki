@@ -7,11 +7,7 @@
 
 # Machine Learning
 
-### Computer Vision
-
-- [Chess Piece Recognition](Chess-Piece-Recognition)
-
-### Natural Language Processing
+- [Computer Vision - Chess Piece Recognition](Chess-Piece-Recognition)
 
 - [Natural Language Processing](Natural-Language-Processing)
 
