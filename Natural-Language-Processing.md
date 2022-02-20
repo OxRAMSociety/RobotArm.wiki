@@ -38,3 +38,9 @@ The webapp is used as the main interface for the natural language component. It 
 - The "/record" endpoint, when called, starts recording from a microphone, and perform text to speech conversion, returning the text.
   
 - The "/predict" endpoint calls the Rasa model, using the message passed to it, and returns the model predictions
+
+
+## Results
+
+The most promising model currently uses the DIETClassifier for both the Intent classification and Entity classification.
+[Overview of results](https://github.com/OxRAMSociety/RobotArm/blob/main/RobotArmNLP/Rasa/results/General_report.docx)
