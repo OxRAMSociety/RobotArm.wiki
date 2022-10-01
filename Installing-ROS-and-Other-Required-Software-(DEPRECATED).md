@@ -1,4 +1,6 @@
 
+## DEPRECATED - This page will eventually be updated to act as a quick-start for users familiar with ROS, but for now I suggest starting [here](https://github.com/OxRAMSociety/RobotArm/wiki/Software:-Start-Here!) instead.
+
 # Introduction
 
 In this tutorial, we will be installing and setting up everything needed to control the RBX1 arm. We will also test the software pipeline at the end of the tutorial by giving commands to the simulated arm and sending the calculated joint trajectories to an Arduino Mega (2560) board.
