@@ -3,7 +3,9 @@
 
 # Software & ROS
 
-- [Installing ROS and Other Required Software](Installing-ROS-and-Other-Required-Software)
+- [Start Here!](https://github.com/OxRAMSociety/RobotArm/wiki/Software:-Start-Here!)
+
+- [Installing ROS and Other Required Software (DEPRECATED)](https://github.com/OxRAMSociety/RobotArm/wiki/Installing-ROS-and-Other-Required-Software-(DEPRECATED))
 
 # Machine Learning
 
