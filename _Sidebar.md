@@ -5,7 +5,7 @@
 
 - [Start Here!](https://github.com/OxRAMSociety/RobotArm/wiki/Software:-Start-Here!)
 
-- [Using the Tolulu Webcam with ROS](https://github.com/OxRAMSociety/RobotArm/wiki/Using the Tolulu Webcam with ROS)
+- [Using the Tolulu Webcam with ROS](https://github.com/OxRAMSociety/RobotArm/wiki/Using-the-Tolulu-Webcam-with-ROS)
 
 - [Installing ROS and Other Required Software (DEPRECATED)](https://github.com/OxRAMSociety/RobotArm/wiki/Installing-ROS-and-Other-Required-Software-(DEPRECATED))
 
