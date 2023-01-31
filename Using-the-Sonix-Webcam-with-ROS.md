@@ -9,3 +9,5 @@ The relevant topic will be `/camera/color/image_raw` - you can subscribe to this
 3) If you want to view the camera feed: `rosrun rqt_image_view rqt_image_view`
 
 TODO: Camera calibration
+
+I suggest using `camera_calibration` to generate camera intrinsics and `image_proc` to process the camera data accordingly
