@@ -8,7 +8,7 @@ The relevant topic for the raw camera feed will be `/camera/color/image_raw` - y
 
 3) If you want to view the raw camera feed: `rosrun rqt_image_view rqt_image_view`
 
-You can subscribe to the `camera/color/image_raw` topic just like any other ROS topic. If you want to use the camera in a Python script, do could use something like this:
+You can subscribe to the `camera/color/image_raw` topic just like any other ROS topic. If you want to use the camera in a Python script, you could use something like this:
 
 ```python
     # Imports
