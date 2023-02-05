@@ -1,4 +1,4 @@
-Requirements: [`apriltag`](https://github.com/AprilRobotics/apriltag) and [`apriltag_ros`](https://github.com/AprilRobotics/apriltag_ros) packages, both cloned into your workspac
+Requirements: [`apriltag`](https://github.com/AprilRobotics/apriltag) and [`apriltag_ros`](https://github.com/AprilRobotics/apriltag_ros) packages, both cloned into your workspace
 
 This guide assumes you already have the camera running with ROS.
 
