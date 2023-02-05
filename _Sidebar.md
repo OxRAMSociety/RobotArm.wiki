@@ -7,6 +7,8 @@
 
 - [Using the Sonix Webcam with ROS](https://github.com/OxRAMSociety/RobotArm/wiki/Using-the-Sonix-Webcam-with-ROS)
 
+- [Detecting AprilTags in ROS}(https://github.com/OxRAMSociety/RobotArm/wiki/Detecting-AprilTags-in-ROS)
+
 - [Installing ROS and Other Required Software (DEPRECATED)](https://github.com/OxRAMSociety/RobotArm/wiki/Installing-ROS-and-Other-Required-Software-(DEPRECATED))
 
 # Machine Learning
