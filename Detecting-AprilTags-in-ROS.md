@@ -1,6 +1,6 @@
 Requirements: [`apriltag`](https://github.com/AprilRobotics/apriltag) and [`apriltag_ros`](https://github.com/AprilRobotics/apriltag_ros) packages, both cloned into your workspace
 
-This guide assumes you already have the Sonix camera running with ROS.
+This guide assumes you already have the Sonix webcam running with ROS.
 
 1) Go to /apriltag_ros/config and edit both the config files to suit the AprilTags that you are using. You must specify the right AprilTag type, and add each AprilTag ID that you are using as well as their sizes.
 
