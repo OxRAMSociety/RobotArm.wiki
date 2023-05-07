@@ -20,7 +20,10 @@
 # Electronics
 
 - [Arduino and RAMPS](Arduino-and-RAMPS)
+
 - [Hardware build log](Hardware-build-log)
+
+- [Electronics Updates: TT 2023](Electronics-Updates:-TT-2023)
 
 # 3D printing
 
@@ -28,6 +31,7 @@
 - [3D printed parts](3D-printed-parts)
 
 # Modifications to the Design
+
 - [Compilation of Modifications to Hardware](Compilation-of-Modifications-to-Hardware)
 
 # Guidelines
