@@ -23,7 +23,7 @@
 
 - [Hardware build log](Hardware-build-log)
 
-- [Electronics Updates: TT 2023](Electronics-Updates:-TT-2023)
+- [Electronics Updates: TT 2023](https://github.com/OxRAMSociety/RobotArm/wiki/Electronics-Updates:-TT-2023)
 
 # 3D printing
 
