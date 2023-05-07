@@ -19,11 +19,11 @@
 
 # Electronics
 
+- [Electronics Updates: TT 2023](https://github.com/OxRAMSociety/RobotArm/wiki/Electronics-Updates:-TT-2023)
+
 - [Arduino and RAMPS](Arduino-and-RAMPS)
 
 - [Hardware build log](Hardware-build-log)
-
-- [Electronics Updates: TT 2023](https://github.com/OxRAMSociety/RobotArm/wiki/Electronics-Updates:-TT-2023)
 
 # 3D printing
 
