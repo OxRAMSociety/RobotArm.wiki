@@ -21,6 +21,8 @@
 
 - [Electronics Updates: TT 2023](https://github.com/OxRAMSociety/RobotArm/wiki/Electronics-Updates:-TT-2023)
 
+- [Status of Stepper Motors and Drivers: TT 2023](https://github.com/OxRAMSociety/RobotArm/wiki/Status-of-Stepper-Motors-and-Drivers:-TT-2023)
+
 - [Arduino and RAMPS](Arduino-and-RAMPS)
 
 - [Hardware build log](Hardware-build-log)
