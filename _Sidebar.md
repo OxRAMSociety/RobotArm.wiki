@@ -9,6 +9,8 @@
 
 - [Detecting AprilTags in ROS](https://github.com/OxRAMSociety/RobotArm/wiki/Detecting-AprilTags-in-ROS)
 
+- [State Machine Design] (https://github.com/OxRAMSociety/RobotArm/wiki/State-Machine-Design)
+
 - [Installing ROS and Other Required Software (DEPRECATED)](https://github.com/OxRAMSociety/RobotArm/wiki/Installing-ROS-and-Other-Required-Software-(DEPRECATED))
 
 # Machine Learning
