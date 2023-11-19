@@ -1,5 +1,5 @@
-State Machine version 1.0 //
-Last edited 19/11/2023 //
+State Machine version 1.0 
+Last edited 19/11/2023 
 Maintaners: Emir Kocak , Zhiyu Zheng
 
 **Overview**
